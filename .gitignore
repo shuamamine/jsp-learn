@@ -1,0 +1,17 @@
+/Servers
+.metadata
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo   
+*.DS_Store
+*.class
+*.jar
+.project
+.classpath
+.settings
+/apache-tomcat-10.1.42
+.jsdtscope
+MANIFEST.MF
+web.xml
