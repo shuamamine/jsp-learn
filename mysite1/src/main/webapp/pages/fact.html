@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JSP Demo</title>
+</head>
+<style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      padding: 20px;
+    }
+
+    .factorial-form {
+      max-width: 400px;
+      margin: 40px auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .factorial-form label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .factorial-form input[type="number"] {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      transition: border-color 0.3s;
+    }
+
+    .factorial-form input[type="number"]:focus {
+      border-color: #007bff;
+      outline: none;
+    }
+
+    .factorial-form button[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #007bff;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease-in-out;
+    }
+
+    .factorial-form button[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 480px) {
+      .factorial-form {
+        padding: 20px;
+      }
+    }
+
+</style>
+<body>
+	<form action="fact.jsp" class="factorial-form" method="POST">
+		<label for="intnum">Enter an Integer No.: </label>
+     	 <input type="number" id="intnum" name="intno">
+     	 <button type="submit">Factorial</button>
+	</form>
+</body>
+</html>
